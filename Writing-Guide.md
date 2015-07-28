@@ -1,5 +1,3 @@
-# Writing guide
-
 This writing guide helps you to produce content and related communications for our organisation’s website.
 
 It features tips, examples and an editorial style guide to help make sure the content that is produced for our website and other digital channels is clear, usable, customer-friendly and most importantly consistent.
