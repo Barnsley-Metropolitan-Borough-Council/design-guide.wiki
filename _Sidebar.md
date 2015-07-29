@@ -1,3 +1,3 @@
-# Our Writing Guide
+# Writing Guide
 
 It was produced by [The Workshop](http://www.theworkshop.co.uk) specifically for our website, but is openly shared for other local government organisations to use. Also see the [LocalGov Digital Content Standards] (http://localgovdigital.info/localgov-digital-makers/outputs/digital-content-standards/) that we're produced shortly afterwards. We intend to merge our guide into the LocalGov Digital work at some point.
