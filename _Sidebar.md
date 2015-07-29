@@ -1,0 +1,1 @@
+This guide was produced by [The Workshop](http://www.theworkshop.co.uk) specifically for Barnsley Council but is openly shared for other organisations to use.
