@@ -216,3 +216,102 @@ Here are a few examples of business-speak, with suggested replacements:
 | magnitude | size |
 
 For a full list, take a look at [The A to Z of Alternative Words](http://www.plainenglish.co.uk/files/alternative.pdf) (new window).
+
+# Web content principles
+
+The most important thing to consider when writing for the web is what users want.
+
+How many times have you been on a site that asks you millions of questions before being given access to the information or tasks you want? Or have you been waylaid by confusing navigation? Were you frustrated? Did you abandon your task or pick up the phone instead?
+
+When a visitor comes to http://www.barnsley.gov.uk (new window), they have a level of goodwill. And to establish trust in our website, we need to make sure we keep this level high. Words are a vital tool for doing this. Even before visitors get to our site.
+
+These next principles for producing great web content should keep us on track and help us design the best possible experience for our customers.
+
+## Visual clarity
+
+Writing for the web is not the same as writing for print.
+
+Perhaps the simplest rule is to have a think about how you read when you’re browsing the web. Use headlines, small amounts of bold (not underlines) to highlight key words, and bulleted lists to make it easy to understand the key points.
+
+## Active, not passive
+
+If you construct a sentence so that the person or thing on the receiving end is upfront, you’re probably using the ‘passive voice’:
+
+* You will be contacted…
+* Performance is measured…
+* It is assumed that…
+
+It’s better to avoid the passive voice as much as you can in your writing, as it tends to sound formal, vague and unfriendly.
+
+The ‘active voice’ – where we talk about someone actually doing something – usually comes across as sharper and more customer-focused:
+
+| Don’t say | Do say |
+| --------- | ------ |
+| Household waste will be collected once a week | We collect household waste once a week |
+
+Where you can, it’s often a good idea to use the ‘imperative’ – this is a type of active voice where we don’t use ‘we’ or ‘you’ at all, because we’re giving an instruction – ‘do this’. For example:
+
+> To apply for a permit, complete a Club Gaming Application Form.
+
+It’s not about barking orders at the reader, but about being direct and unambiguous, motivating the reader and striking a confident tone. It’s a good option.
+
+If you’re trying to involve the reader by using ‘you’, it’s easy to fall into the trap of using the passive:
+
+> You will be assessed under the rules…
+
+This doesn’t say who’s doing the assessing – the customer is just having it done to them. In this case, it would be better to say ‘we will assess your situation according to the rules…’
+
+### When the passive is okay
+
+The passive voice is not banned altogether: in certain situations, it can be your best option.
+
+* To make something less hostile: ‘The bill has not been paid’ sounds less accusing than ‘You have not paid the bill’.
+* To avoid taking the blame: ‘A mistake was made’ rather than ‘We made a mistake’.
+* When you don’t know who did it: ‘A decision was taken…’.
+* If it helps the wording or just sounds better: ‘The stadium plans were approved’ – if it doesn’t matter who approved the plans, it’s good to get the important words up front.
+
+These are exceptions though. About 80 to 90% of the verbs that you use should be active.
+
+## Microcopy
+
+‘Microcopy’ means the little bits of text on websites that offer help and instructions to visitors.
+
+This includes things like form labels, pop-up messages, the text on buttons, and the names of links. These all provide opportunities for us to reassure the visitor by given them a useful tip, just at the point where they need it.
+
+For example, when a customer is filling in a form to pay a parking fine, what should the ‘action button’ say? Add to basket? Pay now? Proceed? It’s important that we think through the implications of the words we use in situations like this, and don’t dash them off at the last minute, or leave them to others (such as developers) to write.
+
+Here are a few tips to use when you’re called on to generate microcopy:
+
+* Walk through the process as if you were the customer.
+* Provide reassurance – but not extra words for the sake of it. If you want to provide extra information only to people who actually request it, consider putting it behind a help (‘?’) or information (‘i’) button.
+* Don’t make too many assumptions about the user’s level of understanding.
+* Offer help at the point where it’s needed.
+* Avoid jargon at all costs.
+
+## Scannability
+
+Focus on ‘scannability’ – most users scan screens more than they read them, so make sure your copy is easy to interpret at a glance.
+
+Copy should be ‘chunked up’ for screen – see the inverted pyramid principle below.
+
+## The inverted pyramid principle
+
+Write your copy so that the most important information is at the top – that way, people who only read your opening paragraph can still get a clear idea of what that page is about.
+
+This differs to writing for print, where the opening paragraph is often used as an attention grabber and you have the luxury of developing ideas over a number of pages.
+
+## Capitals in headings, menus and titles
+
+Whenever you write a new heading, menu item or article title make sure you use sentence case (only capitalise the first word).
+
+You can still capitalise any words that need it. For example:
+
+* Special educational needs
+* Schools in Barnsley
+* The council’s Corporate Plan
+
+## Writing links
+
+Make links meaningful: ‘Click here’ and ‘Find out more’ don’t let the user know what to expect from their next action.
+
+‘Download the latest report’ and ‘Find your nearest grit bin’ tell them exactly what they need to know about where they’re going next. This is best practice and is actually a legal requirement of the W3C AA accessibility guidelines.
